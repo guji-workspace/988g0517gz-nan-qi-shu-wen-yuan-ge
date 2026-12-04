@@ -1,0 +1,11 @@
+# 《南齊書》文淵閣本第 10 册：Commons 文淵閣四庫全書 0259冊.djvu 第 481–544 页，一页拆四个半叶，共 254 页。
+id: "10"
+title: 南齊書 第10册
+raw_dir: data_full/10
+raw_pattern: "{page}.png"
+cv_version: "0.10.31"
+dev_set: [36, 73, 109, 145, 181, 218]
+notes: "开书体检（2026-12-04）初稿；先行册待定。"
+params:
+  row_segment:
+    layout_prior: corpus/daizhige/layout_slots.jsonl
